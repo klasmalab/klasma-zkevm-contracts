@@ -1,0 +1,14 @@
+[profile.default]
+src = "contracts/"
+out = "out"
+evm_version="cancun"
+solc_version = "0.8.24"
+libs = ['node_modules', 'contracts/lib']
+cache_path = "cache-forge"
+test = "contracts/test/foundry"
+remappings = [
+    "@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/",
+    "@openzeppelin/contracts-upgradeable=node_modules/@openzeppelin/contracts-upgradeable/",
+    "@openzeppelin/contracts-v4/=node_modules/@openzeppelin/contracts-v4/",
+    "@openzeppelin/contracts-upgradeable-v4/=node_modules/@openzeppelin/contracts-upgradeable-v4/"
+]
